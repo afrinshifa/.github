@@ -23,7 +23,8 @@ The proposed solution involves creating a custom, localized **Internal Developer
 - Helm
 - Projects code
 ## Architecture diagram
-![[idp-architecture.png|900]]
+![[idp-architecture.png|900]]  
+![](/asset/image/idp/idp-architecture.png)
 
 
 ## How the IDP works?
